@@ -248,8 +248,8 @@
 "The settings helper isn't available." = "設定ヘルパを利用できません。";
 
 /* Frameworks/NBSettings/NBAuthorizationPanel.m:462 */
-"Only the user at the screen can unlock." = "ロック解除できるのは、画面の前にいるユーザだけです。";
+"Only the user at the screen can unlock." = "画面の前のユーザだけが解除できます。";
 
 /* Frameworks/NBSettings/NBAuthorizationPanel.m:465 */
-"Click the lock to prevent further changes." = "これ以上変更できないようにするには、カギをクリックしてください。";
+"Click the lock to prevent further changes." = "カギをクリックすると変更できなくなります。";
 
